@@ -6,10 +6,6 @@ description: A sample of relevant projects.
 nav: true
 ---
 
-# Research projects
-
-[Andrew Mah](/) · [Email](mailto:andrew.mah44@gmail.com)
-
 <a id="length-generalization"></a>
 
 ## Representational drift and length generalization in recurrent networks
