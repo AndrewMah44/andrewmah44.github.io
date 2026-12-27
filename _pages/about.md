@@ -29,63 +29,50 @@ latest_posts:
 ---
 
 ## About Me 
+I’m a machine learning researcher working with [Alex Williams](https://neurostatslab.org/) at the Flatiron Institute [Center for Computational Neuroscience](https://www.simonsfoundation.org/flatiron/computational-neuroscience/). I study how sequence models use past observations to infer what’s happening now and predict what comes next. I work with models I can analyze mathematically, then test my explanations by changing how the networks compute and measuring how their predictions change.
 
-I’m a Flatiron Research Fellow at the Flatiron Institute [Center for Computational Neuroscience](https://www.simonsfoundation.org/flatiron/computational-neuroscience/), working with [Alex Williams](https://neurostatslab.org/). I study how neural networks represent and use information to perform inference, using small, but surprisingly powerful, models that I can analyze in closed form.
+**I’m seeking research scientist roles in mechanistic interpretability, sequence modeling, and probabilistic reasoning.** [Get in touch](mailto:andrew.mah44@gmail.com).
 
-Two recent results:
+## Research highlights
 
-* **Why a linear state-space model fails to length-generalize in a hierarchical language task.** Across seeds, linear RNNs + MLP readout trained on bounded-depth Dyck languages varied widely in how well they extrapolated. I traced the failures to a slow drift mode in the linear recurrence that gradually pushes the representation out of the region where the readout is accurate. Clamping that mode at inference time, with no retraining, restores performance at up to 100x the training length.
+### Why do some sequence models fail on longer inputs?
 
-* **When linear models are enough.** We proved error bounds showing that forward filters on a broad class of hidden Markov models can be well approximted by linear recurrent models, and validated the bounds on 230 randomly generated and adversarial HMMs (NeurIPS 2026).  The bounds depend on easily computable properties of the HMM, which gives a practical check for when a task actually requires nonlinear inference.
+Train the same network architecture several times on short sequences, and the resulting models can behave very differently on longer ones. I studied this puzzle in linear recurrent networks with nonlinear readouts trained to predict the next symbol in sequences of nested brackets.
 
-These questions are inspired by my Ph.D. work at NYU with [Christine Constantinople](https://constantinoplelab.com/), where I studied how uncertainty about hidden states shapes learning and decision-making in the brain. I now ask what artificial networks infer about hidden structure and how they use it. So even though I've traded rats for JAX and behavioral rigs for GPU clusters, the underlying questions remain the same.
+I traced failures to a slow drift in the network’s internal state. As the sequence grows, that drift moves the state into a region where the readout makes inaccurate predictions. In affected models, correcting the drift at inference time restored performance on sequences **up to 100× the training length**, without retraining.
 
-I’m seeking research scientist roles in interpretable AI, sequence models, and probabilistic reasoning.
+<!-- Add a poster or preprint link when available. A plot of prediction error versus sequence length before and after the intervention would fit here. -->
 
-## Selected Publications
+### When can linear networks approximate Bayesian inference?
 
-**Mah, A.**\*, Pughe-Sanford, J.L.\*, Harvey, S.E., & Williams, A. (2026) 
-Linear approximations to HMM filtering
-_Advances in Neural Information Processing Systems_.
+**NeurIPS 2026** · [Paper](https://openreview.net/forum?id=9ETaeeas7a)
 
-<!-- <div style="margin-left: 16px;">
-  <p>Summary: We show that linear dynamical systems can closely approximate Bayesian filtering in a class of hidden Markov models, including canonical examples from mechanistic interpretability research. We empirically validate these on linear RNNs trained across a variety of randomly-generated and adverserial HMMs.
-  </p>
-</div> -->
+An ideal observer updates its beliefs as each new observation arrives. That update is generally nonlinear. How closely can a network with linear recurrent dynamics approximate it?
 
-&emsp;<a href="/assets/pdf/NeurIPS_2026_Linear_HMMs.pdf">
-  <button type="button">PDF</button>
-</a>
-<a href="https://github.com/AndrewMah44/linear-hmms">
-  <button type="button">Code</button>
-</a>
+We derived bounds on the approximation error for hidden Markov models (HMMs) and tested them on **230 randomly generated and adversarial HMMs**. The bounds use properties of the HMM that are easy to compute, so we can identify settings where a linear network should perform well before we train one.
 
-**Mah, A.**, Golden, C.E., & Constantinople, C.M. (2024). Dopamine transients encode reward prediction errors independent of learning rates. _Cell Reports_, 43(10). DOI: 10.1016/j.celrep.2024.114840
+<!-- Restore the HMM code link beside the paper. -->
 
-<!-- <div style="margin-left: 16px;">
-  <p>Summary: Animals adjust their behavior in response to uncertainty about the environment’s overall reward rate, but dopamine reward prediction errors are unaffected by this uncertainty. However, these signals do reflect uncertainty about reward timing, suggesting that distinct forms of uncertainty differentially influence behavior and dopamine signaling.
-  </p>
-</div> -->
+## What I’m exploring next
 
-&emsp;<a href="/assets/pdf/mah_2024.pdf">
-  <button type="button">PDF</button>
-</a>
-<a href="https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate">
-  <button type="button">Code</button>
-</a>
+When a model makes a mistake, has it lost the information it needs, or does it still encode that information but fail to use it? I’m interested in developing tests that distinguish these explanations in larger sequence models and using the results to design targeted interventions.
 
+## Selected publications
 
-**Mah, A.**, Schiereck, S.S., Bossio, V., & Constantinople, C.M. (2023). Distinct value computations support rapid sequential decisions. _Nature Communications_, 14(1), 7573. DOI: 10.1038/s41467-023-43250-x
+**[Linear approximations to HMM filtering](https://openreview.net/forum?id=9ETaeeas7a)**  
+**A. Mah**\*, J. L. Pughe-Sanford\*, S. E. Harvey, and A. Williams  
+*NeurIPS*, 2026 · \*Equal contribution
 
-<!-- <div style="margin-left: 16px;">
-  <p>Summary: Using reinforcement learning models and behavioral data from more than 100 rats, we find that animals use hidden-state inference to guide some behaviors but not others, revealing distinct computations underlying sequential decisions.
-  </p>
-</div> -->
+**[Dopamine transients encode reward prediction errors independent of learning rates](https://doi.org/10.1016/j.celrep.2024.114840)**  
+**A. Mah**, C. E. Golden, and C. M. Constantinople  
+*Cell Reports*, 2024
 
-&emsp;<a href="/assets/pdf/mah_2023.pdf">
-  <button type="button">PDF</button>
-</a>
-<a href="https://github.com/constantinoplelab/published/tree/main/rat_behavior">
-  <button type="button">Code</button>
-</a>
+<!-- Restore the Cell Reports code link here. -->
 
+**[Distinct value computations support rapid sequential decisions](https://doi.org/10.1038/s41467-023-43250-x)**  
+**A. Mah**, S. S. Schiereck, V. Bossio, and C. M. Constantinople  
+*Nature Communications*, 2023 · [Code](https://github.com/constantinoplelab/published/tree/main/rat_behavior) · [Data](https://doi.org/10.5281/zenodo.10031483)
+
+## Background
+
+During my Ph.D. at NYU with Christine Constantinople, I studied how rats adjust their learning rate when they’re uncertain whether their environment has changed. That work shaped how I approach neural networks today. I start with a hypothesis about what a system infers from its observations, then design an experiment that can distinguish it from competing explanations.
