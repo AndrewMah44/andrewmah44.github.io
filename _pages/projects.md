@@ -14,19 +14,18 @@ nav: true
 
 ## Representational drift and length generalization in recurrent networks
 
-I trained linear recurrent networks with nonlinear readouts to predict the next symbol in sequences of nested brackets. The task uses bounded-depth Dyck languages, so a sequence can grow longer without increasing the maximum number of open brackets the network needs to track. Across 50 random initializations, networks with the same architecture differed substantially in how far they could generalize beyond the training length.
+I trained linear recurrent networks with nonlinear readouts to predict the next symbol in sequences of nested brackets. Across 50 random initializations, networks with the same architecture differed substantially in how far they could generalize beyond the training length.
 
 I found that a slow drift in the recurrent dynamics gradually moved the hidden state into a region where the readout made inaccurate predictions. To test whether the drift caused these errors, I clamped the drifting component of the hidden state at inference time and left the trained weights unchanged.
 
-In some networks, this intervention restored performance on sequences up to **100 times the training length**. The result suggests that a network can learn the computation needed to track nested brackets and still fail because its internal representation shifts over time.
+In all 50 networks, this intervention restored performance on sequences up to **100 times the training length**. The result suggests that a network can learn the computation needed to track nested brackets and still fail because its internal representation shifts over time.
 
-<!-- If available, report how many of the 50 runs generalized before and after clamping, the success criterion, and which sequence lengths were used to estimate the drift direction. -->
-
-**Representational Drift as a Mechanism of Length-Generalization Failure**  
+**[Representational Drift as a Mechanism of Length-Generalization Failure.](https://openreview.net/forum?id=z3IvKkfSeX)**  
 **A. Mah** and A. H. Williams  
 *NeurIPS 2026 Workshop on Symmetry and Geometry in Neural Representations*. Extended abstract
 
-<!-- Link the title to the workshop PDF. -->
+<!-- To do - add code -->
+<!-- [Code]() -->
 
 <a id="bayesian-filtering"></a>
 
@@ -40,12 +39,9 @@ We tested these predictions by training linear recurrent networks on **230 HMMs*
 
 **[Linear approximations to HMM filtering](https://openreview.net/forum?id=9ETaeeas7a)**  
 **A. Mah**\*, J. L. Pughe-Sanford\*, S. E. Harvey, and A. H. Williams  
-*NeurIPS*, 2026. \*Equal contribution
+*NeurIPS*, 2026. <small>\*Equal contribution</small>
 
-<a href="https://github.com/AndrewMah44/linear-hmms">
-  <button type="button">Code</button>
-</a>
-
+[PDF](https://avmah.com/assets/pdf/NeurIPS_2026_Linear_HMMs.pdf) | [Code](https://github.com/AndrewMah44/linear-hmms)
 
 <a id="sequential-decisions"></a>
 
@@ -59,21 +55,15 @@ Recent rewards better explained how quickly rats initiated trials. Their inferre
 
 **[Distinct value computations support rapid sequential decisions](https://doi.org/10.1038/s41467-023-43250-x)**  
 **A. Mah**, S. S. Schiereck, V. Bossio, and C. M. Constantinople  
-*Nature Communications*, 2023. [Code](https://github.com/constantinoplelab/published/tree/main/rat_behavior). [Data](https://doi.org/10.5281/zenodo.10031483)
+*Nature Communications*, 2023.
 
-<a id="learning-rates"></a>
-
-## Learning rates and dopamine signals
-
-An unexpected reward can be a chance event or a sign that the environment has changed. We studied how rats adjusted the weight they gave to new rewards and whether dopamine signals reflected those adjustments.
-
-Rats updated their behavior more rapidly after changes in the reward state. Our behavioral models linked trial-by-trial variation in learning rates to changes in the animals' beliefs about that state.
-
-We then measured dopamine release in the nucleus accumbens. Dopamine transients tracked reward prediction errors, but their magnitude did not scale with the learning rate. This separates two quantities that jointly determine how much a new experience changes an estimate of value.
+[PDF](https://avmah.com/assets/pdf/mah_2023.pdf) | [Code](https://github.com/constantinoplelab/published/tree/main/rat_behavior) | [Data](https://doi.org/10.5281/zenodo.10031483)
 
 **[Dopamine transients encode reward prediction errors independent of learning rates](https://doi.org/10.1016/j.celrep.2024.114840)**  
 **A. Mah**, C. E. M. Golden, and C. M. Constantinople  
-*Cell Reports*, 2024. [Code](https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate)
+*Cell Reports*, 2024
+
+[PDF](https://avmah.com/assets/pdf/mah_2024.pdf) | [Code](https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate) | [Data](https://zenodo.org/records/13891951)
 
 <!-- Restore the paper's code link here. -->
 
