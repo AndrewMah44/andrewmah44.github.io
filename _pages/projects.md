@@ -37,7 +37,7 @@ We tested these predictions by training linear recurrent networks on **230 HMMs*
 **A. Mah**\*, J. L. Pughe-Sanford\*, S. E. Harvey, and A. H. Williams  
 *NeurIPS*, 2026. <small>\*Equal contribution</small>
 
-[PDF](https://avmah.com/assets/pdf/NeurIPS_2026_Linear_HMMs.pdf) | [Code](https://github.com/AndrewMah44/linear-hmms)
+[PDF](https://avmah.com/assets/pdf/NeurIPS_2026_Linear_HMMs.pdf) \| [Code](https://github.com/AndrewMah44/linear-hmms)
 
 <a id="sequential-decisions"></a>
 
@@ -53,13 +53,13 @@ Recent rewards better explained how quickly rats initiated trials. Their inferre
 **A. Mah**, S. S. Schiereck, V. Bossio, and C. M. Constantinople  
 *Nature Communications*, 2023.
 
-[PDF](https://avmah.com/assets/pdf/mah_2023.pdf) | [Code](https://github.com/constantinoplelab/published/tree/main/rat_behavior) | [Data](https://doi.org/10.5281/zenodo.10031483)
+[PDF](https://avmah.com/assets/pdf/mah_2023.pdf) \| [Code](https://github.com/constantinoplelab/published/tree/main/rat_behavior) \| [Data](https://doi.org/10.5281/zenodo.10031483)
 
 **[Dopamine transients encode reward prediction errors independent of learning rates](https://doi.org/10.1016/j.celrep.2024.114840)**  
 **A. Mah**, C. E. M. Golden, and C. M. Constantinople  
 *Cell Reports*, 2024
 
-[PDF](https://avmah.com/assets/pdf/mah_2024.pdf) | [Code](https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate) | [Data](https://zenodo.org/records/13891951)
+[PDF](https://avmah.com/assets/pdf/mah_2024.pdf) \| [Code](https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate) \| [Data](https://zenodo.org/records/13891951)
 
 <!-- Restore the paper's code link here. -->
 

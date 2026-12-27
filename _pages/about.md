@@ -55,7 +55,7 @@ We derived bounds that identify when linear recurrent networks can closely appro
 **A. Mah**, C. E. M. Golden, and C. M. Constantinople  
 *Cell Reports*, 2024
 
-[PDF](https://avmah.com/assets/pdf/mah_2024.pdf) [Code](https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate) [Data](https://zenodo.org/records/13891951)
+[PDF](https://avmah.com/assets/pdf/mah_2024.pdf) \| [Code](https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate) \| [Data](https://zenodo.org/records/13891951)
 
 **[Distinct value computations support rapid sequential decisions](https://doi.org/10.1038/s41467-023-43250-x)**  
 **A. Mah**, S. S. Schiereck, V. Bossio, and C. M. Constantinople  
