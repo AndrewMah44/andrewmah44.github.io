@@ -40,15 +40,12 @@ We tested these predictions by training linear recurrent networks on **230 HMMs*
 
 **[Linear approximations to HMM filtering](https://openreview.net/forum?id=9ETaeeas7a)**  
 **A. Mah**\*, J. L. Pughe-Sanford\*, S. E. Harvey, and A. H. Williams  
-*NeurIPS*, 2026 · \*Equal contribution
+*NeurIPS*, 2026. \*Equal contribution
 
 <a href="https://github.com/AndrewMah44/linear-hmms">
   <button type="button">Code</button>
 </a>
 
-**[Linear Recurrent Networks Approximate Optimal Filtering in Hidden Markov Models](https://openreview.net/pdf/0870ab3078264755faabd04dd7cd49d12dd806b3.pdf)**  
-**A. Mah** and A. H. Williams  
-*NeurIPS 2025 UniReps Workshop*. Extended abstract
 
 <a id="sequential-decisions"></a>
 
@@ -62,11 +59,7 @@ Recent rewards better explained how quickly rats initiated trials. Their inferre
 
 **[Distinct value computations support rapid sequential decisions](https://doi.org/10.1038/s41467-023-43250-x)**  
 **A. Mah**, S. S. Schiereck, V. Bossio, and C. M. Constantinople  
-*Nature Communications*, 2023 · [Code](https://github.com/constantinoplelab/published/tree/main/rat_behavior) · [Data](https://doi.org/10.5281/zenodo.10031483)
-
-<a href="https://github.com/constantinoplelab/published/tree/main/rat_behavior">
-  <button type="button">Code</button>
-</a>
+*Nature Communications*, 2023. [Code](https://github.com/constantinoplelab/published/tree/main/rat_behavior). [Data](https://doi.org/10.5281/zenodo.10031483)
 
 <a id="learning-rates"></a>
 
@@ -80,12 +73,7 @@ We then measured dopamine release in the nucleus accumbens. Dopamine transients 
 
 **[Dopamine transients encode reward prediction errors independent of learning rates](https://doi.org/10.1016/j.celrep.2024.114840)**  
 **A. Mah**, C. E. M. Golden, and C. M. Constantinople  
-*Cell Reports*, 2024
-
-<a href="https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate">
-  <button type="button">Code</button>
-</a>
-
+*Cell Reports*, 2024. [Code](https://github.com/constantinoplelab/Mah2024_dynamic_learning_rate)
 
 <!-- Restore the paper's code link here. -->
 
